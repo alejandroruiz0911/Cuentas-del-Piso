@@ -1,0 +1,14 @@
+### Guardar un gasto
+POST http://localhost:8080/api/gastos
+Content-Type: application/json
+
+{
+  "pisoId": 1,
+  "pagadoPor": 1,
+  "concepto": "Compra Mercadona",
+  "importeCent": 2350,
+  "fecha": "2026-11-26"
+}
+
+### Recuperar el gasto
+GET http://localhost:8080/api/gastos/2
